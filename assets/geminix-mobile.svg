@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="142" viewBox="0 0 660 142">
+ <style>text{font-family:"Microsoft YaHei","PingFang SC",sans-serif}.en{font-family:Consolas,monospace}.no{font-family:Georgia,serif;font-style:italic}</style>
+ <rect width="100%" height="100%" fill="#fff9f0"/>
+   <g transform="translate(36 28) scale(0.86)">
+    <circle cx="50" cy="50" r="50" fill="#efd6d6"/>
+    <g stroke="#5b3845" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"><rect x="10" y="15" width="57" height="43" rx="13" fill="#fffaf1"/><path d="M22 56v12l14-12" fill="#fffaf1"/>
+ <path d="M43 40H80Q90 40 90 52V69Q90 78 80 78V89L65 78H43Q33 78 33 68V50Q33 40 43 40Z" fill="#bd586a"/>
+ <path d="M49 54v6m20-6v6m-14 6q5 4 9 0" stroke="#fff9ef" fill="none"/><path d="M23 32h14m-7-7v14"/></g>
+   </g>
+   <text x="140" y="61" fill="#442b35" font-size="33" font-weight="bold">Geminix</text>
+   <text x="140" y="105" fill="#64444b" font-size="23.5">拉 Gemini 和 Codex 进群，分工写代码。</text>
+   
+   <path d="M0 20 20 0M1 0H20V19" transform="translate(599 37)" fill="none" stroke="#a3364e" stroke-width="3.6"/></svg>

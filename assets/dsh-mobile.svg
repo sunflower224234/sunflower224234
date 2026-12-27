@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="142" viewBox="0 0 660 142">
+ <style>text{font-family:"Microsoft YaHei","PingFang SC",sans-serif}.en{font-family:Consolas,monospace}.no{font-family:Georgia,serif;font-style:italic}</style>
+ <rect width="100%" height="100%" fill="#fff9f0"/>
+   <g transform="translate(36 28) scale(0.86)">
+    <circle cx="50" cy="50" r="50" fill="#e4dcec"/>
+    <g stroke="#5b3845" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"><path d="M15 59V44a35 35 0 0 1 70 0v15" fill="none" stroke-width="6"/>
+ <rect x="8" y="45" width="21" height="32" rx="8" fill="#fff6ec"/><rect x="71" y="45" width="21" height="32" rx="8" fill="#fff6ec"/>
+ <path d="M82 76q0 12-27 12M38 46v14m12-26v38m12-30v22" fill="none" stroke-width="5"/><rect x="43" y="83" width="17" height="9" rx="4" fill="#d27784"/></g>
+   </g>
+   <text x="140" y="61" fill="#442b35" font-size="33" font-weight="bold">DSH 插件集</text>
+   <text x="140" y="105" fill="#64444b" font-size="23.5">给 DeepSeek 换人格，让它开口读回复。</text>
+   
+   <path d="M0 20 20 0M1 0H20V19" transform="translate(599 37)" fill="none" stroke="#a3364e" stroke-width="3.6"/></svg>

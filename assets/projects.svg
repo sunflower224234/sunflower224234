@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="82" viewBox="0 0 1200 82">
+ <style>text{font-family:"Microsoft YaHei","PingFang SC",sans-serif}.en{font-family:Consolas,monospace}.no{font-family:Georgia,serif;font-style:italic}</style>
+ <rect width="100%" height="100%" fill="#fff9f0"/><g fill="#a3364e">
+ <text x="54" y="58" class="no" font-size="34">02</text>
+ <text x="116" y="57" font-size="31" font-weight="bold" letter-spacing="2">项目选集</text>
+ <text class="en" x="279" y="55" text-anchor="start" letter-spacing="3" font-size="19">PROJECTS</text></g>
+ <path d="M54 80H1146" stroke="#bf9f92" stroke-width="1.2"/></svg>
