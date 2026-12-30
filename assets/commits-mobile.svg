@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="660" height="458" viewBox="0 0 660 458">
-  <title>公开仓库默认分支提交 · 2026.01 — 2026.12 UTC · 32 次 · 15 天</title>
+  <title>公开仓库默认分支提交 · 2026.01 — 2026.12 UTC · 41 次 · 20 天</title>
   <style>text{font-family:Consolas,monospace}.cn{font-family:"Microsoft YaHei","PingFang SC",sans-serif}.serif{font-family:Georgia,serif;font-style:italic}</style>
   <rect width="100%" height="100%" fill="#fff9f0"/>
   <g fill="#a3364e"><text x="36" y="58" class="serif" font-size="34">01</text>
@@ -8,8 +8,8 @@
   <text x="624" y="55" font-size="22" text-anchor="end" fill="#785b60">2026.01 — 2026.12 · UTC</text>
   <path d="M36 80H624" stroke="#bf9f92" stroke-width="1.2"/>
   <g fill="#a3364e" font-size="78" class="serif">
-    <text x="36" y="170" class="serif">32</text>
-    <text x="337" y="170" class="serif">15</text>
+    <text x="36" y="170" class="serif">41</text>
+    <text x="337" y="170" class="serif">20</text>
   </g>
   <g fill="#412e36" font-size="26">
     <text class="cn" x="36" y="211">公开提交</text>
@@ -22,18 +22,18 @@
       <circle cy="-4" r="4" fill="#e2c9be"/><text y="36" font-size="22" fill="#785b60">03</text></g><g transform="translate(207.5 394)" text-anchor="middle">
       <circle cy="-4" r="4" fill="#e2c9be"/><text y="36" font-size="22" fill="#785b60">04</text></g><g transform="translate(256.5 394)" text-anchor="middle">
       <circle cy="-4" r="4" fill="#e2c9be"/><text y="36" font-size="22" fill="#785b60">05</text></g><g transform="translate(305.5 394)" text-anchor="middle">
-      <rect y="-10.600000000000001" x="-12" width="24" height="10.600000000000001" rx="4" fill="#d58a91"/>
-         <text y="-21.600000000000023" fill="#412e36" font-size="24">1</text><text y="36" font-size="22" fill="#785b60">06</text></g><g transform="translate(354.5 394)" text-anchor="middle">
-      <rect y="-53" x="-12" width="24" height="53" rx="4" fill="#d58a91"/>
-         <text y="-64" fill="#412e36" font-size="24">5</text><text y="36" font-size="22" fill="#785b60">07</text></g><g transform="translate(403.5 394)" text-anchor="middle">
-      <rect y="-21.200000000000003" x="-12" width="24" height="21.200000000000003" rx="4" fill="#d58a91"/>
-         <text y="-32.19999999999999" fill="#412e36" font-size="24">2</text><text y="36" font-size="22" fill="#785b60">08</text></g><g transform="translate(452.5 394)" text-anchor="middle">
+      <rect y="-7.571428571428571" x="-12" width="24" height="7.571428571428571" rx="4" fill="#d58a91"/>
+         <text y="-18.571428571428555" fill="#412e36" font-size="24">1</text><text y="36" font-size="22" fill="#785b60">06</text></g><g transform="translate(354.5 394)" text-anchor="middle">
+      <rect y="-37.85714285714286" x="-12" width="24" height="37.85714285714286" rx="4" fill="#d58a91"/>
+         <text y="-48.85714285714289" fill="#412e36" font-size="24">5</text><text y="36" font-size="22" fill="#785b60">07</text></g><g transform="translate(403.5 394)" text-anchor="middle">
+      <rect y="-15.142857142857142" x="-12" width="24" height="15.142857142857142" rx="4" fill="#d58a91"/>
+         <text y="-26.142857142857167" fill="#412e36" font-size="24">2</text><text y="36" font-size="22" fill="#785b60">08</text></g><g transform="translate(452.5 394)" text-anchor="middle">
+      <rect y="-75.71428571428572" x="-12" width="24" height="75.71428571428572" rx="4" fill="#d58a91"/>
+         <text y="-86.71428571428572" fill="#412e36" font-size="24">10</text><text y="36" font-size="22" fill="#785b60">09</text></g><g transform="translate(501.5 394)" text-anchor="middle">
+      <rect y="-45.42857142857142" x="-12" width="24" height="45.42857142857142" rx="4" fill="#d58a91"/>
+         <text y="-56.428571428571445" fill="#412e36" font-size="24">6</text><text y="36" font-size="22" fill="#785b60">10</text></g><g transform="translate(550.5 394)" text-anchor="middle">
+      <rect y="-22.71428571428571" x="-12" width="24" height="22.71428571428571" rx="4" fill="#d58a91"/>
+         <text y="-33.71428571428572" fill="#412e36" font-size="24">3</text><text y="36" font-size="22" fill="#785b60">11</text></g><g transform="translate(599.5 394)" text-anchor="middle">
       <rect y="-106" x="-12" width="24" height="106" rx="4" fill="#a3364e"/>
-         <text y="-117" fill="#412e36" font-size="24">10</text><text y="36" font-size="22" fill="#785b60">09</text></g><g transform="translate(501.5 394)" text-anchor="middle">
-      <rect y="-63.599999999999994" x="-12" width="24" height="63.599999999999994" rx="4" fill="#d58a91"/>
-         <text y="-74.60000000000002" fill="#412e36" font-size="24">6</text><text y="36" font-size="22" fill="#785b60">10</text></g><g transform="translate(550.5 394)" text-anchor="middle">
-      <rect y="-31.799999999999997" x="-12" width="24" height="31.799999999999997" rx="4" fill="#d58a91"/>
-         <text y="-42.80000000000001" fill="#412e36" font-size="24">3</text><text y="36" font-size="22" fill="#785b60">11</text></g><g transform="translate(599.5 394)" text-anchor="middle">
-      <rect y="-53" x="-12" width="24" height="53" rx="4" fill="#d58a91"/>
-         <text y="-64" fill="#412e36" font-size="24">5</text><text y="36" font-size="22" fill="#785b60">12</text></g>
+         <text y="-117" fill="#412e36" font-size="24">14</text><text y="36" font-size="22" fill="#785b60">12</text></g>
 </svg>
